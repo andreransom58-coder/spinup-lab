@@ -1,0 +1,23 @@
+{
+  "name": "xrp-ledger-monitor",
+  "version": "1.0.0",
+  "description": "Real-time XRP Ledger transaction monitor",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "xrp",
+    "ledger",
+    "monitor",
+    "cryptocurrency"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "xrpl": "^3.0.0",
+    "ws": "^8.14.2"
+  }
+}
